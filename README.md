@@ -345,12 +345,6 @@ Complete class-wise precision, recall, F1-score, IoU, overall accuracy (OA), and
 | **SwinT** | 2h 50m | 232 | 117 | 22.66 |
 | **BEiT** | 2h 40m | 437 | 302 | 12.79 |
 
-### Key Findings
-
-- Increasing class granularity from 3 to 5 classes reduced mean F1-score by up to 0.123 and mean IoU by up to 0.176 across architectures.
-- Across the 3-class and 5-class settings, **ConvNeXt**, **SwinT**, and **BEiT** formed the upper-performing cluster (pairwise Wilcoxon signed-rank tests between ConvNeXt vs. SwinT and SwinT vs. BEiT were non-significant at α = 0.05), while differing significantly from the earlier CNN baselines (PSPNet, DeepLabv3+, HRNet).
-- **ConvNeXt** achieved the highest class-wise F1 and IoU on the structurally complex **Building** (0.779 / 0.638) and **Road** (0.654 / 0.485) categories in the 5-class task while maintaining lower computational cost (98.1 GFLOPs, 31.36 FPS) than SwinT (117 GFLOPs, 22.66 FPS) and BEiT (302 GFLOPs, 12.79 FPS).
-
 ### Normalized Confusion Matrices (Five-Class)
 
 <p align="center">
