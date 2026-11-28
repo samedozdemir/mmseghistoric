@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+conda-meta/
+
+# Datasets and local data directories (root-anchored so configs/_base_/datasets/ is tracked)
+/data/
+/datasets/
+/IMG_and_Label/
+/1-TrainingData/
+
+# Checkpoints, pretrained weights, and training outputs
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.bin
+*.safetensors
+pretrain/
+checkpoints/
+work_dirs/
+3-CKPTS/
+4-Predictions/
+outputs/
+
+# Large geospatial / raster imagery
+*.tif
+*.tiff
+*.geotiff
+*.ecw
+*.jp2
+*.las
+*.laz
+
+# Manuscripts, office files, and archives
+*.docx
+*.odt
+*.pptx
+*.zip
+*.tar
+*.tar.gz
+*.7z
+.~lock.*
+
+# Jupyter / IDE / OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use these configurations, evaluation scripts, or reported results in your research, please cite the accompanying published article."
+type: software
+title: "Investigating class granularity in historical aerial image segmentation: a comparative analysis of CNN and transformer-based models"
+authors:
+  - family-names: "Dihkan"
+    given-names: "Mustafa"
+    affiliation: "Department of Geomatics Engineering, Karadeniz Technical University, Trabzon, Turkey"
+  - family-names: "Akbulut"
+    given-names: "Zeynep"
+    email: "zeynepakbulut@gumushane.edu.tr"
+    affiliation: "Department of Geomatics Engineering, Gumushane University, Gumushane, Turkey"
+  - family-names: "Güler"
+    given-names: "Gülsena"
+    affiliation: "Department of Geomatics Engineering, Karadeniz Technical University, Trabzon, Turkey"
+  - family-names: "Özdemir"
+    given-names: "Samed"
+    affiliation: "Department of Geomatics Engineering, Gumushane University, Gumushane, Turkey"
+  - family-names: "Karsli"
+    given-names: "Fevzi"
+    affiliation: "Department of Geomatics Engineering, Karadeniz Technical University, Trabzon, Turkey"
+repository-code: "https://github.com/samedozdemir/mmseghistoric"
+doi: "10.1080/01431161.2026.2660253"
+url: "https://doi.org/10.1080/01431161.2026.2660253"
+license: Apache-2.0
+keywords:
+  - historical aerial imagery
+  - semantic segmentation
+  - land cover classification
+  - class granularity
+  - vision transformer
+  - mmsegmentation
+preferred-citation:
+  type: article
+  title: "Investigating class granularity in historical aerial image segmentation: a comparative analysis of CNN and transformer-based models"
+  authors:
+    - family-names: "Dihkan"
+      given-names: "Mustafa"
+    - family-names: "Akbulut"
+      given-names: "Zeynep"
+    - family-names: "Güler"
+      given-names: "Gülsena"
+    - family-names: "Özdemir"
+      given-names: "Samed"
+    - family-names: "Karsli"
+      given-names: "Fevzi"
+  journal: "International Journal of Remote Sensing"
+  volume: 47
+  issue: 11
+  start: 4934
+  end: 4964
+  year: 2026
+  publisher:
+    name: "Taylor & Francis"
+  doi: "10.1080/01431161.2026.2660253"
+  url: "https://doi.org/10.1080/01431161.2026.2660253"

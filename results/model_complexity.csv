@@ -1,0 +1,8 @@
+model,family,backbone,pretraining,batch_size,optimizer,learning_rate,training_time_5class,parameters_m,gflops,fps
+PSPNet,CNN,ResNet-50,ImageNet-1K,8,SGD,0.01,1h 48m,46.604,44.698,57.69
+DeepLabv3+,CNN,ResNet-50,ImageNet-1K,8,SGD,0.01,2h 01m,41.218,44.127,51.30
+HRNet,CNN,HRNetV2-W18,ImageNet-1K,8,SGD,0.01,48m,9.637,4.648,36.30
+ConvNeXt,CNN,ConvNeXt-L,ImageNet-21K,8,AdamW,6e-5,2h 50m,233,98.144,31.36
+ViT,Transformer,ViT-B/16,ImageNet-1K,8,AdamW,6e-5,3h 01m,142,107,31.32
+SwinT,Transformer,Swin-L,ImageNet-21K,2,AdamW,6e-5,2h 50m,232,117,22.66
+BEiT,Transformer,BEiT-L,ImageNet-21K,2,AdamW,6e-5,2h 40m,437,302,12.79
